@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #f5f5dc;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="co.edu.uniquindio.clinicaraul.viewController.DashboardViewController">
+   <children>
+      <HBox layoutY="42.0" prefHeight="359.0" prefWidth="601.0">
+         <children>
+            <Pane prefHeight="401.0" prefWidth="132.0" style="-fx-background-color: #f5f5dc;">
+               <children>
+                  <Button fx:id="btnpropietario" layoutX="-2.0" layoutY="29.0" mnemonicParsing="false" onAction="#clickpropietario" prefHeight="41.0" prefWidth="131.0" style="-fx-background-color: #f5f5dc; -fx-cursor: hand; -fx-background-radius: 20;" text="Propietario" />
+                  <Button fx:id="btnmascota" layoutY="77.0" mnemonicParsing="false" onAction="#clickmascota" prefHeight="41.0" prefWidth="131.0" style="-fx-background-color: #f5f5dc; -fx-cursor: hand; -fx-background-radius: 20;" text="Mascota" />
+                  <Button fx:id="btnveterano" layoutY="126.0" mnemonicParsing="false" onAction="#clickveterano" prefHeight="41.0" prefWidth="131.0" style="-fx-background-color: #f5f5dc; -fx-cursor: hand; -fx-background-radius: 20;" text="Veterinario" />
+                  <ImageView fitHeight="111.0" fitWidth="111.0" layoutX="10.0" layoutY="234.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@imagenes/vaca.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </Pane>
+            <Pane prefHeight="359.0" prefWidth="470.0" style="-fx-background-color: #ffff; -fx-background-radius: 20;">
+               <children>
+                  <Pane fx:id="panepropietario" prefHeight="359.0" prefWidth="470.0" style="-fx-background-color: #ffff; -fx-background-radius: 20;">
+                     <children>
+                        <TextField fx:id="txtNombrePro" layoutX="235.0" layoutY="79.0" style="-fx-background-color: #99c6ed; -fx-background-radius: 20;" />
+                        <TextField fx:id="txtIdPro" layoutX="235.0" layoutY="125.0" style="-fx-background-color: #99c6ed; -fx-background-radius: 20;" />
+                        <TextField fx:id="txtTel" layoutX="235.0" layoutY="167.0" style="-fx-background-color: #99c6ed; -fx-background-radius: 20;" />
+                        <TextField fx:id="txtDirec" layoutX="235.0" layoutY="217.0" style="-fx-background-color: #99c6ed; -fx-background-radius: 20;" />
+                        <Label layoutX="13.0" layoutY="78.0" prefHeight="80.0" prefWidth="177.0" text="Añade a un propietario de mascota" textOverrun="CLIP" wrapText="true">
+                           <font>
+                              <Font name="Trebuchet MS Bold" size="20.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="235.0" layoutY="70.0" style="-fx-background-color: #ffff; -fx-background-radius: 20;" text="Nombre" />
+                        <Label layoutX="235.0" layoutY="117.0" style="-fx-background-color: #ffff; -fx-background-radius: 20;" text="Identificacion" />
+                        <Label layoutX="237.0" layoutY="161.0" style="-fx-background-color: #ffff; -fx-background-radius: 20;" text="Telefono" />
+                        <Label layoutX="235.0" layoutY="209.0" style="-fx-background-color: #ffff; -fx-background-radius: 20;" text="Direccion" />
+                        <Button fx:id="btnRegis" layoutX="298.0" layoutY="282.0" mnemonicParsing="false" onAction="#clickRegis" prefHeight="41.0" prefWidth="86.0" style="-fx-background-color: #7289da; -fx-cursor: hand; -fx-background-radius: 20;" text="Registrar" textFill="WHITE" />
+                     </children></Pane>
+                  <Pane fx:id="panemascota" prefHeight="359.0" prefWidth="470.0" style="-fx-background-color: #ffff; -fx-background-radius: 20;" visible="false">
+                     <children>
+                        <Label layoutX="14.0" layoutY="77.0" prefHeight="80.0" prefWidth="177.0" text="Añade a una mascota" textOverrun="CLIP" wrapText="true">
+                           <font>
+                              <Font name="Trebuchet MS Bold" size="20.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="txtNombreMas" layoutX="250.0" layoutY="46.0" style="-fx-background-color: #99c6ed; -fx-background-radius: 20;" />
+                        <TextField fx:id="txtRaza" layoutX="250.0" layoutY="92.0" style="-fx-background-color: #99c6ed; -fx-background-radius: 20;" />
+                        <TextField fx:id="txtEdad" layoutX="250.0" layoutY="132.0" style="-fx-background-color: #99c6ed; -fx-background-radius: 20;" />
+                        <ChoiceBox fx:id="chcPropietario" layoutX="249.0" layoutY="217.0" prefWidth="150.0" style="-fx-background-color: #99c6ed; -fx-background-radius: 20; -fx-cursor: hand;" />
+                        <ChoiceBox fx:id="chcEspecie" layoutX="249.0" layoutY="256.0" prefWidth="150.0" style="-fx-background-color: #99c6ed; -fx-background-radius: 20; -fx-cursor: hand;" />
+                        <Label layoutX="251.0" layoutY="38.0" style="-fx-background-color: #ffff; -fx-background-radius: 20;" text="Nombre" />
+                        <Label layoutX="251.0" layoutY="84.0" style="-fx-background-color: #ffff; -fx-background-radius: 20;" text="Raza" />
+                        <Label layoutX="250.0" layoutY="124.0" style="-fx-background-color: #ffff; -fx-background-radius: 20;" text="Edad" />
+                        <Label layoutX="251.0" layoutY="209.0" style="-fx-background-color: #ffff; -fx-background-radius: 20;" text="Propietario" />
+                        <Label layoutX="251.0" layoutY="248.0" style="-fx-background-color: #ffff; -fx-background-radius: 20;" text="Especie" />
+                        <Button fx:id="btnRegisMas" layoutX="318.0" layoutY="292.0" mnemonicParsing="false" onAction="#clickRegisMas" prefHeight="41.0" prefWidth="86.0" style="-fx-background-color: #7289da; -fx-cursor: hand; -fx-background-radius: 20;" text="Registrar" textFill="WHITE" />
+                        <TextField fx:id="txtIdMas" layoutX="250.0" layoutY="173.0" style="-fx-background-color: #99c6ed; -fx-background-radius: 20;" />
+                        <Label layoutX="250.0" layoutY="165.0" style="-fx-background-color: #ffff; -fx-background-radius: 20;" text="Identificacion" />
+                     </children>
+                  </Pane>
+                  <Pane fx:id="paneveterinario" prefHeight="359.0" prefWidth="470.0" style="-fx-background-color: #fffff; -fx-background-radius: 20;" visible="false">
+                     <children>
+                        <Label layoutX="14.0" layoutY="73.0" prefHeight="80.0" prefWidth="177.0" text="Añade a un veterinario" textOverrun="CLIP" wrapText="true">
+                           <font>
+                              <Font name="Trebuchet MS Bold" size="20.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="txtIdVet" layoutX="253.0" layoutY="128.0" style="-fx-background-color: #99c6ed; -fx-background-radius: 20;" />
+                        <TextField fx:id="txtNombreVet" layoutX="253.0" layoutY="88.0" style="-fx-background-color: #99c6ed; -fx-background-radius: 20;" />
+                        <ChoiceBox fx:id="chcEspeciali" layoutX="252.0" layoutY="220.0" prefWidth="150.0" style="-fx-background-color: #99c6ed; -fx-background-radius: 20; -fx-cursor: hand;" />
+                        <Label layoutX="254.0" layoutY="75.0" style="-fx-background-color: #ffff; -fx-background-radius: 20;" text="Nombre" />
+                        <Label layoutX="254.0" layoutY="120.0" style="-fx-background-color: #ffff; -fx-background-radius: 20;" text="Identificacion" />
+                        <Label layoutX="254.0" layoutY="212.0" style="-fx-background-color: #ffff; -fx-background-radius: 20;" text="Especialidad" />
+                        <Button fx:id="btnRegisVet" layoutX="318.0" layoutY="279.0" mnemonicParsing="false" onAction="#clickRegisVet" prefHeight="41.0" prefWidth="86.0" style="-fx-background-color: #7289da; -fx-cursor: hand; -fx-background-radius: 20;" text="Registrar" textFill="WHITE" />
+                     </children>
+                  </Pane>
+               </children>
+            </Pane>
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>

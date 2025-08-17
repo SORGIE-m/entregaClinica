@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #f5f5dc;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="co.edu.uniquindio.clinicaraul.viewController.BuscarCitasViewController">
+    <children>
+        <VBox layoutX="50.0" layoutY="30.0" prefHeight="340.0" prefWidth="500.0" style="-fx-background-color: #ffff; -fx-background-radius: 20; -fx-padding: 15;">
+            <children>
+                <Label style="-fx-text-fill: #333333;" text="Buscar Citas por Día">
+                    <font>
+                        <Font name="Trebuchet MS Bold" size="20.0" />
+                    </font>
+                </Label>
+
+                <HBox spacing="10">
+                    <children>
+                        <DatePicker fx:id="dateBuscar" promptText="Seleccione una fecha" style="-fx-background-color: #99c6ed; -fx-background-radius: 20;" />
+                        <Button fx:id="btnBuscarCitas" onAction="#clickBuscar" prefWidth="100" style="-fx-background-color: #7289da; -fx-text-fill: white; -fx-background-radius: 20; -fx-cursor: hand;" text="Buscar" />
+                    </children>
+                </HBox>
+
+                <TableView fx:id="tablaCitas" prefHeight="250.0" prefWidth="480.0" style="-fx-background-radius: 10; -fx-border-color: #ddd; -fx-border-radius: 10;">
+                    <columns>
+                        <TableColumn fx:id="colHora" prefWidth="80" text="Hora" />
+                        <TableColumn fx:id="colMascota" prefWidth="120" text="Mascota" />
+                        <TableColumn fx:id="colPropietario" prefWidth="120" text="Propietario" />
+                        <TableColumn fx:id="colVeterinario" prefWidth="120" text="Veterinario" />
+                    </columns>
+                </TableView>
+            </children>
+        </VBox>
+      <Button fx:id="btnRegresar" layoutX="519.0" layoutY="358.0" mnemonicParsing="false" onAction="#clickRegresar" text="Regresar" />
+    </children>
+</AnchorPane>

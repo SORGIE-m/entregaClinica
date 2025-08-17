@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #f5f5dc;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="co.edu.uniquindio.clinicaraul.viewController.LobbyPersonalViewController">
+   <children>
+      <VBox layoutX="50.0" layoutY="38.0" prefHeight="324.0" prefWidth="500.0" style="-fx-background-color: #ffff; -fx-background-radius: 20;">
+         <children>
+            <Pane prefHeight="55.0" prefWidth="500.0">
+               <children>
+                  <Label alignment="CENTER" prefHeight="54.0" prefWidth="500.0" text="Bienvenido Personal de Trabajo" textAlignment="CENTER" textOverrun="CLIP" wrapText="true">
+                     <font>
+                        <Font name="Trebuchet MS Bold" size="20.0" />
+                     </font>
+                  </Label>
+               </children></Pane>
+            <VBox prefHeight="270.0" prefWidth="500.0">
+               <children>
+                  <Pane prefHeight="200.0" prefWidth="200.0" style="-fx-border-color: #f3f3ca;">
+                     <children>
+                        <Button fx:id="btnRegistrarElem" layoutX="62.0" layoutY="11.0" mnemonicParsing="false" onAction="#clickRegistrarElem" prefHeight="46.0" prefWidth="377.0" style="-fx-background-color: #f3f3ca; -fx-background-radius: 20; -fx-cursor: hand;" text="Registrar Elementos">
+                           <font>
+                              <Font name="Trebuchet MS" size="20.0" />
+                           </font>
+                        </Button>
+                     </children></Pane>
+                  <Pane prefHeight="200.0" prefWidth="200.0" style="-fx-border-color: #f3f3ca;">
+                     <children>
+                        <Button fx:id="btnAgenConsul" layoutX="62.0" layoutY="11.0" mnemonicParsing="false" onAction="#clickAgenConsul" prefHeight="46.0" prefWidth="377.0" style="-fx-background-color: #f3f3ca; -fx-background-radius: 20; -fx-cursor: hand;" text="Agendar Consultas">
+                           <font>
+                              <Font name="Trebuchet MS" size="20.0" />
+                           </font>
+                        </Button>
+                     </children></Pane>
+                  <Pane prefHeight="200.0" prefWidth="200.0" style="-fx-border-color: #f3f3ca;">
+                     <children>
+                        <Button fx:id="btnHistoriConsul" layoutX="62.0" layoutY="11.0" mnemonicParsing="false" onAction="#clickHistoriConsul" prefHeight="46.0" prefWidth="377.0" style="-fx-background-color: #f3f3ca; -fx-background-radius: 20; -fx-cursor: hand;" text="Historial Consultas">
+                           <font>
+                              <Font name="Trebuchet MS" size="20.0" />
+                           </font>
+                        </Button>
+                     </children></Pane>
+                  <Pane prefHeight="200.0" prefWidth="200.0" style="-fx-border-color: #f3f3ca;">
+                     <children>
+                        <Button fx:id="btnBuscarCit" layoutX="62.0" layoutY="11.0" mnemonicParsing="false" onAction="#clickBuscarCit" prefHeight="46.0" prefWidth="377.0" style="-fx-background-color: #f3f3ca; -fx-background-radius: 20; -fx-cursor: hand;" text="Buscar Citas">
+                           <font>
+                              <Font name="Trebuchet MS" size="20.0" />
+                           </font>
+                        </Button>
+                     </children>
+                  </Pane>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
